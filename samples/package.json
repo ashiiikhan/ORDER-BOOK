@@ -1,0 +1,18 @@
+{
+  "name": "orderbooks-samples",
+  "version": "1.0.0",
+  "description": "Sample implementations with the OrderBooks module",
+  "scripts": {
+    "binance": "node binance.js",
+    "bybit": "node bybit.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "author": "Tiago Siebler",
+  "license": "MIT",
+  "dependencies": {
+    "binance": "^2.15.22",
+    "bybit-api": "^4.2.0",
+    "orderbooks": "^1.1.14"
+  }
+}
